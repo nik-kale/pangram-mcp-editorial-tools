@@ -1,0 +1,35 @@
+{
+  "name": "pangram-mcp-editorial-tools",
+  "version": "1.0.0",
+  "description": "MCP server for Pangram AI attribution APIs - editorial transparency and quality assurance for AI-assisted writing",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "pangram",
+    "ai-attribution",
+    "editorial-tools",
+    "transparency",
+    "quality-assurance",
+    "claude",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
